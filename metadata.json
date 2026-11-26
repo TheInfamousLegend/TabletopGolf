@@ -1,0 +1,8 @@
+{
+  "name": "Tabletop Nine",
+  "description": "A 3D tabletop mini-golf game across nine handcrafted diorama holes featuring ramps, moving bumpers, aim-and-power drag controls, par tracking, and celebratory particle bursts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
